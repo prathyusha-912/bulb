@@ -1,0 +1,22 @@
+<html>
+    <head>
+        <title>BULB</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <center>
+            <img src="bulboff.png" id="Bulb"><br>
+            <button onclick="bulbTurnOn()" >Turn On</button>
+            
+            <button onclick="bulbTurnOff()" >Turn Off</button>
+        </center>
+        <script>
+            function bulbTurnOn(){
+                document.getElementById('Bulb').src="bulbon.png"
+            }
+            function bulbTurnOff(){
+                document.getElementById('Bulb').src="bulboff.png"
+            }
+        </script>
+    </body>
+</html>
